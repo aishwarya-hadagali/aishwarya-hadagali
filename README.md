@@ -2,7 +2,7 @@
 
 Readme · MD
 <h1 align="center">Hi, I'm Aishwarya 👋</h1>
-<h3 align="center">Aspiring Data Analyst / Data Scientist · EDA & BI · Bengaluru, India</h3>
+<h3 align="center">Data Analyst | Business Analyst · Python, SQL, Power BI · Bengaluru, India</h3>
  
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Turning+raw+data+into+decisions;SQL+%2B+Python+%2B+Power+BI;I+ship+dashboards%2C+not+just+notebooks" alt="Typing SVG" />
